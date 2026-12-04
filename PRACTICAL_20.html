@@ -1,0 +1,161 @@
+FAULTY CODE:
+
+<html>
+<head>
+<title>College Website</title>
+<style>
+body { font-family: Arial; margin: 0 }
+header { backgound-color: #1f3a5f; colour: white; text-align: centre; padding: 20 }
+nav { display: flex; justify-content: center-align; background-color: #2e86c1 }
+nav a { color: white; padding: 12px; text-decoration: none }
+.cards { display: flex; gap: 20px; padding: 20px }
+.card { width: 30%; border: 1px solid #999; padding: 15px; margin-top: -20px }
+.card h3 { color: #1f3a5f
+.card p { font-size: 14 }
+</style>
+</head>
+<body>
+<header>
+<h1>XYZ College of Engineering</h2>
+</header>
+<nav>
+<a href="indx.html">Home</a>
+<a href="abuot.html">About</a>
+<a href="courses.htm">Courses</a>
+<a href="contact.html">Contact</a>
+</nav>
+<div class="cards">
+<div class="card">
+<h3>Admissions</h3>
+<p>Admissions are open for 2026.
+</div>
+<div class="card">
+<h3>Placements</h3>
+<img src="placement.jpg">
+<p>Top companies visit our campus.</p>
+</div>
+<div class="card">
+<h3>Events</h3>
+<p>Tech Fest on 15 November.</p>
+</div>
+</body>
+</html>
+
+
+
+Corrected Code:
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College Website</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f4f6f9;
+    }
+
+    /* 1. Header */
+    header {
+      background-color: #1f3a5f;
+      color: white;
+      text-align: center;
+      padding: 25px;
+    }
+
+    /* 2. Navigation Bar */
+    nav {
+      display: flex;
+      justify-content: center;
+      background-color: #2e86c1;
+    }
+
+    nav a {
+      color: white;
+      padding: 14px 20px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      background-color: #1f3a5f;
+    }
+
+    /* 3. Cards Container */
+    .cards {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 30px;
+    }
+
+    /* Individual Card */
+    .card {
+      width: 30%;
+      background-color: white;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      padding: 20px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .card h3 {
+      color: #1f3a5f;
+      margin-top: 0;
+    }
+
+    .card p {
+      font-size: 14px;
+      color: #555;
+    }
+
+    .card img {
+      width: 100%;
+      height: auto;
+      border-radius: 4px;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>XYZ College of Engineering</h1>
+  </header>
+
+  <!-- Navigation Menu -->
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="courses.html">Courses</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <!-- Cards Section -->
+  <div class="cards">
+    
+    <div class="card">
+      <h3>Admissions</h3>
+      <p>Admissions are open for 2026.</p>
+    </div>
+
+    <div class="card">
+      <h3>Placements</h3>
+      <img src="images/lab.jpg" alt="Students in the computer lab">
+      <p>Top companies visit our campus.</p>
+    </div>
+
+    <div class="card">
+      <h3>Events</h3>
+      <p>Tech Fest on 15 November.</p>
+    </div>
+
+  </div>
+
+</body>
+</html>
